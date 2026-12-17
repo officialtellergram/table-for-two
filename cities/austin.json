@@ -948,8 +948,8 @@
       "releaseSchedule": "irregular",
       "releaseTime": "9:00 AM CT",
       "releaseDay": "",
-      "bookingWindow": "50 days",
-      "bookingWindowDays": 50,
+      "bookingWindow": "45 days",
+      "bookingWindowDays": 45,
       "walkIns": true,
       "walkIn": {
         "doors": "To-go window opens at 8 AM",
@@ -1811,8 +1811,8 @@
       "releaseSchedule": "daily",
       "releaseTime": "",
       "releaseDay": "",
-      "bookingWindow": "50 days",
-      "bookingWindowDays": 50,
+      "bookingWindow": "45 days",
+      "bookingWindowDays": 45,
       "walkIns": false,
       "walkIn": null,
       "tips": [
