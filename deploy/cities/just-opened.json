@@ -1,10 +1,52 @@
 {
-  "generated": "2026-12-19T15:58:30+00:00",
+  "generated": "2026-12-19T19:35:47+00:00",
   "party": 2,
   "windowDays": 3,
   "count": 200,
   "new": 0,
   "items": [
+    {
+      "city": "nyc",
+      "spotId": "lilia",
+      "name": "Lilia",
+      "neighborhood": "Williamsburg",
+      "cuisine": "Italian",
+      "date": "2026-12-19",
+      "time": "16:15",
+      "type": "Bar",
+      "party": 2,
+      "url": "https://resy.com/cities/new-york-ny/venues/lilia?date=2026-12-19&seats=2",
+      "firstSeen": "2026-12-19T19:35:47+00:00",
+      "new": false
+    },
+    {
+      "city": "nyc",
+      "spotId": "lilia",
+      "name": "Lilia",
+      "neighborhood": "Williamsburg",
+      "cuisine": "Italian",
+      "date": "2026-12-20",
+      "time": "16:15",
+      "type": "Indoor",
+      "party": 2,
+      "url": "https://resy.com/cities/new-york-ny/venues/lilia?date=2026-12-20&seats=2",
+      "firstSeen": "2026-12-19T19:35:47+00:00",
+      "new": false
+    },
+    {
+      "city": "nyc",
+      "spotId": "lilia",
+      "name": "Lilia",
+      "neighborhood": "Williamsburg",
+      "cuisine": "Italian",
+      "date": "2026-12-20",
+      "time": "21:00",
+      "type": "Indoor",
+      "party": 2,
+      "url": "https://resy.com/cities/new-york-ny/venues/lilia?date=2026-12-20&seats=2",
+      "firstSeen": "2026-12-19T19:35:47+00:00",
+      "new": false
+    },
     {
       "city": "dc",
       "spotId": "little-pearl",
@@ -17,20 +59,6 @@
       "party": 2,
       "url": "https://resy.com/cities/washington-dc/venues/little-pearl?date=2026-12-19&seats=2",
       "firstSeen": "2026-12-19T05:32:03+00:00",
-      "new": false
-    },
-    {
-      "city": "nyc",
-      "spotId": "cote",
-      "name": "Cote Korean Steakhouse",
-      "neighborhood": "Flatiron",
-      "cuisine": "Korean BBQ / Steakhouse",
-      "date": "2026-12-21",
-      "time": "23:00",
-      "type": "Dining Room",
-      "party": 2,
-      "url": "https://resy.com/cities/new-york-ny/venues/cote-nyc?date=2026-12-21&seats=2",
-      "firstSeen": "2026-12-19T00:01:17+00:00",
       "new": false
     },
     {
@@ -2775,34 +2803,6 @@
       "party": 2,
       "url": "https://resy.com/cities/boston-ma/venues/avra-boston?date=2026-12-20&seats=2",
       "firstSeen": "2026-12-18T20:40:46+00:00",
-      "new": false
-    },
-    {
-      "city": "dc",
-      "spotId": "maru-san",
-      "name": "Maru San",
-      "neighborhood": "Capitol Hill",
-      "cuisine": "Nikkei (Japanese-Peruvian) handroll counter",
-      "date": "2026-12-20",
-      "time": "11:00",
-      "type": "A La Carte Menu",
-      "party": 2,
-      "url": "https://resy.com/cities/washington-dc/venues/maru-san?date=2026-12-20&seats=2",
-      "firstSeen": "2026-12-18T03:31:08+00:00",
-      "new": false
-    },
-    {
-      "city": "dc",
-      "spotId": "maru-san",
-      "name": "Maru San",
-      "neighborhood": "Capitol Hill",
-      "cuisine": "Nikkei (Japanese-Peruvian) handroll counter",
-      "date": "2026-12-20",
-      "time": "12:15",
-      "type": "A La Carte Menu",
-      "party": 2,
-      "url": "https://resy.com/cities/washington-dc/venues/maru-san?date=2026-12-20&seats=2",
-      "firstSeen": "2026-12-18T03:31:08+00:00",
       "new": false
     }
   ]
