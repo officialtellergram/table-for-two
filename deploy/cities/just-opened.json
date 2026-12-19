@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T05:32:03+00:00",
+  "generated": "2026-12-19T15:58:30+00:00",
   "party": 2,
   "windowDays": 3,
   "count": 200,
@@ -14,34 +14,6 @@
       "date": "2026-12-19",
       "time": "18:00",
       "type": "Patio",
-      "party": 2,
-      "url": "https://resy.com/cities/washington-dc/venues/little-pearl?date=2026-12-19&seats=2",
-      "firstSeen": "2026-12-19T05:32:03+00:00",
-      "new": false
-    },
-    {
-      "city": "dc",
-      "spotId": "little-pearl",
-      "name": "Little Pearl",
-      "neighborhood": "Capitol Hill",
-      "cuisine": "New American tasting menu",
-      "date": "2026-12-19",
-      "time": "19:45",
-      "type": "Dining Room",
-      "party": 2,
-      "url": "https://resy.com/cities/washington-dc/venues/little-pearl?date=2026-12-19&seats=2",
-      "firstSeen": "2026-12-19T05:32:03+00:00",
-      "new": false
-    },
-    {
-      "city": "dc",
-      "spotId": "little-pearl",
-      "name": "Little Pearl",
-      "neighborhood": "Capitol Hill",
-      "cuisine": "New American tasting menu",
-      "date": "2026-12-19",
-      "time": "20:15",
-      "type": "Dining Room",
       "party": 2,
       "url": "https://resy.com/cities/washington-dc/venues/little-pearl?date=2026-12-19&seats=2",
       "firstSeen": "2026-12-19T05:32:03+00:00",
@@ -2803,6 +2775,34 @@
       "party": 2,
       "url": "https://resy.com/cities/boston-ma/venues/avra-boston?date=2026-12-20&seats=2",
       "firstSeen": "2026-12-18T20:40:46+00:00",
+      "new": false
+    },
+    {
+      "city": "dc",
+      "spotId": "maru-san",
+      "name": "Maru San",
+      "neighborhood": "Capitol Hill",
+      "cuisine": "Nikkei (Japanese-Peruvian) handroll counter",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "type": "A La Carte Menu",
+      "party": 2,
+      "url": "https://resy.com/cities/washington-dc/venues/maru-san?date=2026-12-20&seats=2",
+      "firstSeen": "2026-12-18T03:31:08+00:00",
+      "new": false
+    },
+    {
+      "city": "dc",
+      "spotId": "maru-san",
+      "name": "Maru San",
+      "neighborhood": "Capitol Hill",
+      "cuisine": "Nikkei (Japanese-Peruvian) handroll counter",
+      "date": "2026-12-20",
+      "time": "12:15",
+      "type": "A La Carte Menu",
+      "party": 2,
+      "url": "https://resy.com/cities/washington-dc/venues/maru-san?date=2026-12-20&seats=2",
+      "firstSeen": "2026-12-18T03:31:08+00:00",
       "new": false
     }
   ]
