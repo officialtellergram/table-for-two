@@ -6,11 +6,6 @@
       "city": "boston",
       "obs": [
         {
-          "observedAt": "2026-12-02T13:50:34+00:00",
-          "horizonRaw": 29,
-          "scarcity": 0.28
-        },
-        {
           "observedAt": "2026-12-03T18:05:48+00:00",
           "horizonRaw": 30,
           "scarcity": 0.4
@@ -244,6 +239,11 @@
           "observedAt": "2026-12-30T06:09:38+00:00",
           "horizonRaw": 29,
           "scarcity": 0.276
+        },
+        {
+          "observedAt": "2026-12-30T16:00:57+00:00",
+          "horizonRaw": 30,
+          "scarcity": 0.267
         }
       ]
     },
@@ -252,11 +252,6 @@
       "loc": "boston-ma",
       "city": "boston",
       "obs": [
-        {
-          "observedAt": "2026-12-02T13:50:35+00:00",
-          "horizonRaw": 26,
-          "scarcity": 0.938
-        },
         {
           "observedAt": "2026-12-03T18:05:49+00:00",
           "horizonRaw": 28,
@@ -491,6 +486,11 @@
           "observedAt": "2026-12-30T06:09:39+00:00",
           "horizonRaw": 26,
           "scarcity": 1.0
+        },
+        {
+          "observedAt": "2026-12-30T16:00:58+00:00",
+          "horizonRaw": 26,
+          "scarcity": 1.0
         }
       ]
     },
@@ -499,11 +499,6 @@
       "loc": "boston-ma",
       "city": "boston",
       "obs": [
-        {
-          "observedAt": "2026-11-30T08:06:46+00:00",
-          "horizonRaw": 0,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-30T21:21:44+00:00",
           "horizonRaw": 1,
@@ -738,6 +733,11 @@
           "observedAt": "2026-12-29T22:12:29+00:00",
           "horizonRaw": 1,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:00+00:00",
+          "horizonRaw": 1,
+          "scarcity": 0.0
         }
       ]
     },
@@ -746,11 +746,6 @@
       "loc": "boston-ma",
       "city": "boston",
       "obs": [
-        {
-          "observedAt": "2026-11-30T21:21:45+00:00",
-          "horizonRaw": 34,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-12-01T15:58:54+00:00",
           "horizonRaw": 34,
@@ -985,6 +980,11 @@
           "observedAt": "2026-12-29T22:12:30+00:00",
           "horizonRaw": 34,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:01+00:00",
+          "horizonRaw": 34,
+          "scarcity": 0.0
         }
       ]
     },
@@ -993,11 +993,6 @@
       "loc": "boston-ma",
       "city": "boston",
       "obs": [
-        {
-          "observedAt": "2026-11-30T08:06:48+00:00",
-          "horizonRaw": 29,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-30T21:21:46+00:00",
           "horizonRaw": 30,
@@ -1232,6 +1227,11 @@
           "observedAt": "2026-12-29T22:12:31+00:00",
           "horizonRaw": 30,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:03+00:00",
+          "horizonRaw": 30,
+          "scarcity": 0.0
         }
       ]
     },
@@ -1240,11 +1240,6 @@
       "loc": "boston-ma",
       "city": "boston",
       "obs": [
-        {
-          "observedAt": "2026-11-29T22:39:49+00:00",
-          "horizonRaw": 13,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-30T08:06:49+00:00",
           "horizonRaw": 12,
@@ -1479,6 +1474,11 @@
           "observedAt": "2026-12-29T22:12:33+00:00",
           "horizonRaw": 13,
           "scarcity": 0.071
+        },
+        {
+          "observedAt": "2026-12-30T16:01:04+00:00",
+          "horizonRaw": 13,
+          "scarcity": 0.071
         }
       ]
     },
@@ -1487,11 +1487,6 @@
       "loc": "boston-ma",
       "city": "boston",
       "obs": [
-        {
-          "observedAt": "2026-11-28T00:01:16+00:00",
-          "horizonRaw": 12,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-28T07:40:13+00:00",
           "horizonRaw": 13,
@@ -1726,6 +1721,11 @@
           "observedAt": "2026-12-29T22:12:34+00:00",
           "horizonRaw": 13,
           "scarcity": 0.091
+        },
+        {
+          "observedAt": "2026-12-30T16:01:06+00:00",
+          "horizonRaw": 13,
+          "scarcity": 0.111
         }
       ]
     },
@@ -1734,11 +1734,6 @@
       "loc": "boston-ma",
       "city": "boston",
       "obs": [
-        {
-          "observedAt": "2026-11-27T13:48:12+00:00",
-          "horizonRaw": 20,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-28T00:01:17+00:00",
           "horizonRaw": 19,
@@ -1973,6 +1968,11 @@
           "observedAt": "2026-12-29T22:12:35+00:00",
           "horizonRaw": 18,
           "scarcity": 0.333
+        },
+        {
+          "observedAt": "2026-12-30T16:01:08+00:00",
+          "horizonRaw": 20,
+          "scarcity": 0.333
         }
       ]
     },
@@ -1981,11 +1981,6 @@
       "loc": "cambridge-ma",
       "city": "boston",
       "obs": [
-        {
-          "observedAt": "2026-11-27T13:48:14+00:00",
-          "horizonRaw": 26,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-28T00:01:19+00:00",
           "horizonRaw": 25,
@@ -2220,6 +2215,11 @@
           "observedAt": "2026-12-29T22:12:37+00:00",
           "horizonRaw": 29,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:09+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.0
         }
       ]
     },
@@ -2228,11 +2228,6 @@
       "loc": "cambridge-ma",
       "city": "boston",
       "obs": [
-        {
-          "observedAt": "2026-11-26T13:50:25+00:00",
-          "horizonRaw": 59,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-27T00:33:58+00:00",
           "horizonRaw": 58,
@@ -2467,6 +2462,11 @@
           "observedAt": "2026-12-29T22:12:38+00:00",
           "horizonRaw": 59,
           "scarcity": 0.019
+        },
+        {
+          "observedAt": "2026-12-30T16:01:10+00:00",
+          "horizonRaw": 59,
+          "scarcity": 0.0
         }
       ]
     },
@@ -2475,11 +2475,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-19T12:57:52+00:00",
-          "horizonRaw": 41,
-          "scarcity": 1.0
-        },
         {
           "observedAt": "2026-11-19T23:01:54+00:00",
           "horizonRaw": 41,
@@ -2714,6 +2709,11 @@
           "observedAt": "2026-12-29T22:12:59+00:00",
           "horizonRaw": 32,
           "scarcity": 0.952
+        },
+        {
+          "observedAt": "2026-12-30T16:01:32+00:00",
+          "horizonRaw": 31,
+          "scarcity": 1.0
         }
       ]
     },
@@ -2722,11 +2722,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-19T12:57:54+00:00",
-          "horizonRaw": 42,
-          "scarcity": 0.05
-        },
         {
           "observedAt": "2026-11-19T23:01:55+00:00",
           "horizonRaw": 42,
@@ -2961,6 +2956,11 @@
           "observedAt": "2026-12-29T22:13:01+00:00",
           "horizonRaw": 33,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:33+00:00",
+          "horizonRaw": 32,
+          "scarcity": 0.0
         }
       ]
     },
@@ -2969,11 +2969,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-15T15:38:42+00:00",
-          "horizonRaw": 46,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-17T02:55:16+00:00",
           "horizonRaw": 44,
@@ -3208,6 +3203,11 @@
           "observedAt": "2026-12-29T22:13:02+00:00",
           "horizonRaw": 32,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:35+00:00",
+          "horizonRaw": 31,
+          "scarcity": 0.0
         }
       ]
     },
@@ -3216,11 +3216,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-15T15:38:43+00:00",
-          "horizonRaw": 20,
-          "scarcity": 1.0
-        },
         {
           "observedAt": "2026-11-17T02:55:17+00:00",
           "horizonRaw": 18,
@@ -3455,6 +3450,11 @@
           "observedAt": "2026-12-29T22:13:04+00:00",
           "horizonRaw": 21,
           "scarcity": 0.923
+        },
+        {
+          "observedAt": "2026-12-30T16:01:36+00:00",
+          "horizonRaw": 20,
+          "scarcity": 0.833
         }
       ]
     },
@@ -3463,11 +3463,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-15T15:38:44+00:00",
-          "horizonRaw": 46,
-          "scarcity": 0.042
-        },
         {
           "observedAt": "2026-11-17T02:55:19+00:00",
           "horizonRaw": 44,
@@ -3702,6 +3697,11 @@
           "observedAt": "2026-12-29T22:13:05+00:00",
           "horizonRaw": 92,
           "scarcity": 0.736
+        },
+        {
+          "observedAt": "2026-12-30T16:01:37+00:00",
+          "horizonRaw": 91,
+          "scarcity": 0.75
         }
       ]
     },
@@ -3710,11 +3710,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-15T06:20:53+00:00",
-          "horizonRaw": 26,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-15T15:38:45+00:00",
           "horizonRaw": 26,
@@ -3949,6 +3944,11 @@
           "observedAt": "2026-12-29T22:13:07+00:00",
           "horizonRaw": 18,
           "scarcity": 0.214
+        },
+        {
+          "observedAt": "2026-12-30T16:01:39+00:00",
+          "horizonRaw": 24,
+          "scarcity": 0.111
         }
       ]
     },
@@ -3957,11 +3957,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-14T23:53:46+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.095
-        },
         {
           "observedAt": "2026-11-15T06:20:54+00:00",
           "horizonRaw": 27,
@@ -4196,6 +4191,11 @@
           "observedAt": "2026-12-29T22:13:08+00:00",
           "horizonRaw": 29,
           "scarcity": 0.455
+        },
+        {
+          "observedAt": "2026-12-30T16:01:41+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.455
         }
       ]
     },
@@ -4204,11 +4204,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-14T00:53:09+00:00",
-          "horizonRaw": 47,
-          "scarcity": 0.04
-        },
         {
           "observedAt": "2026-11-14T23:53:47+00:00",
           "horizonRaw": 47,
@@ -4443,6 +4438,11 @@
           "observedAt": "2026-12-29T22:13:10+00:00",
           "horizonRaw": 32,
           "scarcity": 0.05
+        },
+        {
+          "observedAt": "2026-12-30T16:01:42+00:00",
+          "horizonRaw": 31,
+          "scarcity": 0.0
         }
       ]
     },
@@ -4451,11 +4451,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-10T02:43:44+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-10T12:34:57+00:00",
           "horizonRaw": 28,
@@ -4690,6 +4685,11 @@
           "observedAt": "2026-12-29T22:13:11+00:00",
           "horizonRaw": 30,
           "scarcity": 0.381
+        },
+        {
+          "observedAt": "2026-12-30T16:01:43+00:00",
+          "horizonRaw": 30,
+          "scarcity": 0.429
         }
       ]
     },
@@ -4698,11 +4698,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-10T02:43:45+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.167
-        },
         {
           "observedAt": "2026-11-10T12:34:58+00:00",
           "horizonRaw": 28,
@@ -4937,6 +4932,11 @@
           "observedAt": "2026-12-29T22:13:13+00:00",
           "horizonRaw": 29,
           "scarcity": 0.19
+        },
+        {
+          "observedAt": "2026-12-30T16:01:45+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.095
         }
       ]
     },
@@ -4945,11 +4945,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-09T18:44:37+00:00",
-          "horizonRaw": 54,
-          "scarcity": 0.179
-        },
         {
           "observedAt": "2026-11-10T12:34:59+00:00",
           "horizonRaw": 53,
@@ -5184,6 +5179,11 @@
           "observedAt": "2026-12-29T22:13:14+00:00",
           "horizonRaw": 60,
           "scarcity": 0.133
+        },
+        {
+          "observedAt": "2026-12-30T16:01:47+00:00",
+          "horizonRaw": 59,
+          "scarcity": 0.136
         }
       ]
     },
@@ -5192,11 +5192,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-06T12:03:14+00:00",
-          "horizonRaw": 17,
-          "scarcity": 0.071
-        },
         {
           "observedAt": "2026-11-08T15:09:00+00:00",
           "horizonRaw": 19,
@@ -5431,6 +5426,11 @@
           "observedAt": "2026-12-29T22:13:15+00:00",
           "horizonRaw": 18,
           "scarcity": 0.071
+        },
+        {
+          "observedAt": "2026-12-30T16:01:48+00:00",
+          "horizonRaw": 17,
+          "scarcity": 0.071
         }
       ]
     },
@@ -5439,11 +5439,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-06T12:03:15+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.069
-        },
         {
           "observedAt": "2026-11-08T15:09:02+00:00",
           "horizonRaw": 28,
@@ -5678,6 +5673,11 @@
           "observedAt": "2026-12-29T22:13:17+00:00",
           "horizonRaw": 29,
           "scarcity": 0.133
+        },
+        {
+          "observedAt": "2026-12-30T16:01:49+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.133
         }
       ]
     },
@@ -5686,11 +5686,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-06T12:03:17+00:00",
-          "horizonRaw": 36,
-          "scarcity": 0.143
-        },
         {
           "observedAt": "2026-11-08T15:09:03+00:00",
           "horizonRaw": 34,
@@ -5925,6 +5920,11 @@
           "observedAt": "2026-12-29T22:13:18+00:00",
           "horizonRaw": 44,
           "scarcity": 0.174
+        },
+        {
+          "observedAt": "2026-12-30T16:01:51+00:00",
+          "horizonRaw": 43,
+          "scarcity": 0.136
         }
       ]
     },
@@ -5933,11 +5933,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-06T12:03:18+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.087
-        },
         {
           "observedAt": "2026-11-08T15:09:04+00:00",
           "horizonRaw": 28,
@@ -6172,6 +6167,11 @@
           "observedAt": "2026-12-29T22:13:20+00:00",
           "horizonRaw": 29,
           "scarcity": 0.091
+        },
+        {
+          "observedAt": "2026-12-30T16:01:52+00:00",
+          "horizonRaw": 28,
+          "scarcity": 0.095
         }
       ]
     },
@@ -6180,11 +6180,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-06T12:03:19+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-08T15:09:06+00:00",
           "horizonRaw": 27,
@@ -6419,6 +6414,11 @@
           "observedAt": "2026-12-29T22:13:21+00:00",
           "horizonRaw": 29,
           "scarcity": 0.05
+        },
+        {
+          "observedAt": "2026-12-30T16:01:54+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.05
         }
       ]
     },
@@ -6427,11 +6427,6 @@
       "loc": "washington-dc",
       "city": "dc",
       "obs": [
-        {
-          "observedAt": "2026-11-06T00:58:21+00:00",
-          "horizonRaw": 13,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-06T12:03:21+00:00",
           "horizonRaw": 13,
@@ -6666,6 +6661,11 @@
           "observedAt": "2026-12-29T22:13:23+00:00",
           "horizonRaw": 14,
           "scarcity": 0.1
+        },
+        {
+          "observedAt": "2026-12-30T16:01:55+00:00",
+          "horizonRaw": 14,
+          "scarcity": 0.1
         }
       ]
     },
@@ -6674,11 +6674,6 @@
       "loc": "houston-tx",
       "city": "houston",
       "obs": [
-        {
-          "observedAt": "2026-11-04T12:04:03+00:00",
-          "horizonRaw": 57,
-          "scarcity": 1.0
-        },
         {
           "observedAt": "2026-11-05T19:59:56+00:00",
           "horizonRaw": 56,
@@ -6913,6 +6908,11 @@
           "observedAt": "2026-12-29T22:13:25+00:00",
           "horizonRaw": 32,
           "scarcity": 1.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:58+00:00",
+          "horizonRaw": 31,
+          "scarcity": 1.0
         }
       ]
     },
@@ -6921,11 +6921,6 @@
       "loc": "houston-tx",
       "city": "houston",
       "obs": [
-        {
-          "observedAt": "2026-11-04T12:04:05+00:00",
-          "horizonRaw": 14,
-          "scarcity": 0.231
-        },
         {
           "observedAt": "2026-11-05T19:59:57+00:00",
           "horizonRaw": 14,
@@ -7160,6 +7155,11 @@
           "observedAt": "2026-12-29T22:13:27+00:00",
           "horizonRaw": 12,
           "scarcity": 0.5
+        },
+        {
+          "observedAt": "2026-12-30T16:01:59+00:00",
+          "horizonRaw": 11,
+          "scarcity": 0.455
         }
       ]
     },
@@ -7168,11 +7168,6 @@
       "loc": "houston-tx",
       "city": "houston",
       "obs": [
-        {
-          "observedAt": "2026-11-04T12:04:06+00:00",
-          "horizonRaw": 88,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-05T19:59:58+00:00",
           "horizonRaw": 87,
@@ -7407,6 +7402,11 @@
           "observedAt": "2026-12-29T22:13:28+00:00",
           "horizonRaw": 61,
           "scarcity": 0.016
+        },
+        {
+          "observedAt": "2026-12-30T16:02:01+00:00",
+          "horizonRaw": 60,
+          "scarcity": 0.016
         }
       ]
     },
@@ -7415,11 +7415,6 @@
       "loc": "houston-tx",
       "city": "houston",
       "obs": [
-        {
-          "observedAt": "2026-11-04T00:36:17+00:00",
-          "horizonRaw": 88,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-04T12:04:08+00:00",
           "horizonRaw": 88,
@@ -7654,6 +7649,11 @@
           "observedAt": "2026-12-29T22:13:30+00:00",
           "horizonRaw": 89,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:02:02+00:00",
+          "horizonRaw": 88,
+          "scarcity": 0.011
         }
       ]
     },
@@ -7662,11 +7662,6 @@
       "loc": "houston-tx",
       "city": "houston",
       "obs": [
-        {
-          "observedAt": "2026-11-02T18:17:21+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-04T00:36:19+00:00",
           "horizonRaw": 26,
@@ -7901,6 +7896,11 @@
           "observedAt": "2026-12-29T22:13:31+00:00",
           "horizonRaw": 27,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:02:03+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.0
         }
       ]
     },
@@ -7909,11 +7909,6 @@
       "loc": "houston-tx",
       "city": "houston",
       "obs": [
-        {
-          "observedAt": "2026-10-30T15:02:01+00:00",
-          "horizonRaw": 12,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-10-31T19:58:28+00:00",
           "horizonRaw": 13,
@@ -8148,6 +8143,11 @@
           "observedAt": "2026-12-29T22:13:33+00:00",
           "horizonRaw": 13,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:02:05+00:00",
+          "horizonRaw": 12,
+          "scarcity": 0.0
         }
       ]
     },
@@ -8156,11 +8156,6 @@
       "loc": "houston-tx",
       "city": "houston",
       "obs": [
-        {
-          "observedAt": "2026-10-30T15:02:02+00:00",
-          "horizonRaw": 29,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-10-31T19:58:29+00:00",
           "horizonRaw": 30,
@@ -8395,6 +8390,11 @@
           "observedAt": "2026-12-29T22:13:34+00:00",
           "horizonRaw": 30,
           "scarcity": 0.065
+        },
+        {
+          "observedAt": "2026-12-30T16:02:06+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.033
         }
       ]
     },
@@ -8403,11 +8403,6 @@
       "loc": "houston-tx",
       "city": "houston",
       "obs": [
-        {
-          "observedAt": "2026-10-30T15:02:03+00:00",
-          "horizonRaw": 62,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-10-31T19:58:30+00:00",
           "horizonRaw": 61,
@@ -8642,6 +8637,11 @@
           "observedAt": "2026-12-29T22:13:35+00:00",
           "horizonRaw": 61,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:02:07+00:00",
+          "horizonRaw": 60,
+          "scarcity": 0.0
         }
       ]
     },
@@ -8650,11 +8650,6 @@
       "loc": "houston-tx",
       "city": "houston",
       "obs": [
-        {
-          "observedAt": "2026-10-30T15:02:05+00:00",
-          "horizonRaw": 62,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-10-31T19:58:32+00:00",
           "horizonRaw": 61,
@@ -8888,6 +8883,11 @@
         {
           "observedAt": "2026-12-29T22:13:37+00:00",
           "horizonRaw": 61,
+          "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:02:09+00:00",
+          "horizonRaw": 60,
           "scarcity": 0.0
         }
       ]
@@ -23562,11 +23562,6 @@
       "city": "atlanta",
       "obs": [
         {
-          "observedAt": "2026-12-04T20:43:52+00:00",
-          "horizonRaw": 29,
-          "scarcity": 0.174
-        },
-        {
           "observedAt": "2026-12-05T17:08:24+00:00",
           "horizonRaw": 28,
           "scarcity": 0.182
@@ -23800,6 +23795,11 @@
           "observedAt": "2026-12-30T06:09:05+00:00",
           "horizonRaw": 28,
           "scarcity": 0.353
+        },
+        {
+          "observedAt": "2026-12-30T16:00:23+00:00",
+          "horizonRaw": 28,
+          "scarcity": 0.353
         }
       ]
     },
@@ -23808,11 +23808,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:43:55+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.333
-        },
         {
           "observedAt": "2026-12-05T17:08:26+00:00",
           "horizonRaw": 28,
@@ -24047,6 +24042,11 @@
           "observedAt": "2026-12-30T06:09:07+00:00",
           "horizonRaw": 24,
           "scarcity": 0.125
+        },
+        {
+          "observedAt": "2026-12-30T16:00:26+00:00",
+          "horizonRaw": 24,
+          "scarcity": 0.188
         }
       ]
     },
@@ -24055,11 +24055,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:43:56+00:00",
-          "horizonRaw": 58,
-          "scarcity": 0.057
-        },
         {
           "observedAt": "2026-12-05T17:08:28+00:00",
           "horizonRaw": 57,
@@ -24294,6 +24289,11 @@
           "observedAt": "2026-12-30T06:09:09+00:00",
           "horizonRaw": 32,
           "scarcity": 0.056
+        },
+        {
+          "observedAt": "2026-12-30T16:00:27+00:00",
+          "horizonRaw": 32,
+          "scarcity": 0.056
         }
       ]
     },
@@ -24302,11 +24302,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:43:58+00:00",
-          "horizonRaw": 58,
-          "scarcity": 0.048
-        },
         {
           "observedAt": "2026-12-05T17:08:29+00:00",
           "horizonRaw": 57,
@@ -24541,6 +24536,11 @@
           "observedAt": "2026-12-30T06:09:10+00:00",
           "horizonRaw": 32,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:00:28+00:00",
+          "horizonRaw": 32,
+          "scarcity": 0.0
         }
       ]
     },
@@ -24549,11 +24549,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:43:59+00:00",
-          "horizonRaw": 95,
-          "scarcity": 0.054
-        },
         {
           "observedAt": "2026-12-05T17:08:30+00:00",
           "horizonRaw": 95,
@@ -24786,6 +24781,11 @@
         },
         {
           "observedAt": "2026-12-30T06:09:11+00:00",
+          "horizonRaw": 95,
+          "scarcity": 0.032
+        },
+        {
+          "observedAt": "2026-12-30T16:00:30+00:00",
           "horizonRaw": 95,
           "scarcity": 0.032
         }
@@ -25044,11 +25044,6 @@
       "city": "atlanta",
       "obs": [
         {
-          "observedAt": "2026-12-04T20:44:02+00:00",
-          "horizonRaw": 89,
-          "scarcity": 0.013
-        },
-        {
           "observedAt": "2026-12-05T17:08:33+00:00",
           "horizonRaw": 89,
           "scarcity": 0.013
@@ -25282,6 +25277,11 @@
           "observedAt": "2026-12-30T06:09:14+00:00",
           "horizonRaw": 89,
           "scarcity": 0.026
+        },
+        {
+          "observedAt": "2026-12-30T16:00:32+00:00",
+          "horizonRaw": 89,
+          "scarcity": 0.026
         }
       ]
     },
@@ -25290,11 +25290,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:03+00:00",
-          "horizonRaw": 29,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-12-05T17:08:34+00:00",
           "horizonRaw": 29,
@@ -25529,6 +25524,11 @@
           "observedAt": "2026-12-30T06:09:15+00:00",
           "horizonRaw": 29,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:00:33+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.0
         }
       ]
     },
@@ -25537,11 +25537,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:05+00:00",
-          "horizonRaw": 29,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-12-05T17:08:36+00:00",
           "horizonRaw": 29,
@@ -25776,6 +25771,11 @@
           "observedAt": "2026-12-30T06:09:16+00:00",
           "horizonRaw": 29,
           "scarcity": 0.034
+        },
+        {
+          "observedAt": "2026-12-30T16:00:35+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.034
         }
       ]
     },
@@ -25784,11 +25784,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:06+00:00",
-          "horizonRaw": 57,
-          "scarcity": 0.097
-        },
         {
           "observedAt": "2026-12-05T17:08:37+00:00",
           "horizonRaw": 56,
@@ -26023,6 +26018,11 @@
           "observedAt": "2026-12-30T06:09:18+00:00",
           "horizonRaw": 59,
           "scarcity": 0.059
+        },
+        {
+          "observedAt": "2026-12-30T16:00:36+00:00",
+          "horizonRaw": 59,
+          "scarcity": 0.059
         }
       ]
     },
@@ -26031,11 +26031,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:08+00:00",
-          "horizonRaw": 27,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-12-05T17:08:39+00:00",
           "horizonRaw": 26,
@@ -26270,6 +26265,11 @@
           "observedAt": "2026-12-30T06:09:19+00:00",
           "horizonRaw": 24,
           "scarcity": 0.091
+        },
+        {
+          "observedAt": "2026-12-30T16:00:38+00:00",
+          "horizonRaw": 24,
+          "scarcity": 0.091
         }
       ]
     },
@@ -26278,11 +26278,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:09+00:00",
-          "horizonRaw": 59,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-12-05T17:08:41+00:00",
           "horizonRaw": 59,
@@ -26517,6 +26512,11 @@
           "observedAt": "2026-12-30T06:09:20+00:00",
           "horizonRaw": 59,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:00:39+00:00",
+          "horizonRaw": 59,
+          "scarcity": 0.0
         }
       ]
     },
@@ -26525,11 +26525,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:11+00:00",
-          "horizonRaw": 44,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-12-05T17:08:42+00:00",
           "horizonRaw": 43,
@@ -26764,6 +26759,11 @@
           "observedAt": "2026-12-30T06:09:21+00:00",
           "horizonRaw": 44,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:00:40+00:00",
+          "horizonRaw": 44,
+          "scarcity": 0.0
         }
       ]
     },
@@ -26772,11 +26772,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:12+00:00",
-          "horizonRaw": 57,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-12-05T17:08:44+00:00",
           "horizonRaw": 59,
@@ -27011,6 +27006,11 @@
           "observedAt": "2026-12-30T06:09:23+00:00",
           "horizonRaw": 87,
           "scarcity": 0.033
+        },
+        {
+          "observedAt": "2026-12-30T16:00:42+00:00",
+          "horizonRaw": 87,
+          "scarcity": 0.033
         }
       ]
     },
@@ -27019,11 +27019,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:13+00:00",
-          "horizonRaw": 58,
-          "scarcity": 0.068
-        },
         {
           "observedAt": "2026-12-05T17:08:45+00:00",
           "horizonRaw": 57,
@@ -27258,6 +27253,11 @@
           "observedAt": "2026-12-30T06:09:24+00:00",
           "horizonRaw": 32,
           "scarcity": 0.061
+        },
+        {
+          "observedAt": "2026-12-30T16:00:43+00:00",
+          "horizonRaw": 32,
+          "scarcity": 0.061
         }
       ]
     },
@@ -27266,11 +27266,6 @@
       "loc": "atlanta-ga",
       "city": "atlanta",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:15+00:00",
-          "horizonRaw": 29,
-          "scarcity": 0.042
-        },
         {
           "observedAt": "2026-12-05T17:08:46+00:00",
           "horizonRaw": 29,
@@ -27505,6 +27500,11 @@
           "observedAt": "2026-12-30T06:09:25+00:00",
           "horizonRaw": 28,
           "scarcity": 0.083
+        },
+        {
+          "observedAt": "2026-12-30T16:00:44+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.08
         }
       ]
     },
@@ -27513,11 +27513,6 @@
       "loc": "austin-tx",
       "city": "austin",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:16+00:00",
-          "horizonRaw": null,
-          "scarcity": null
-        },
         {
           "observedAt": "2026-12-05T17:08:48+00:00",
           "horizonRaw": null,
@@ -27752,6 +27747,11 @@
           "observedAt": "2026-12-30T06:09:27+00:00",
           "horizonRaw": null,
           "scarcity": null
+        },
+        {
+          "observedAt": "2026-12-30T16:00:46+00:00",
+          "horizonRaw": null,
+          "scarcity": null
         }
       ]
     },
@@ -27760,11 +27760,6 @@
       "loc": "austin-tx",
       "city": "austin",
       "obs": [
-        {
-          "observedAt": "2026-12-04T20:44:18+00:00",
-          "horizonRaw": 56,
-          "scarcity": 0.032
-        },
         {
           "observedAt": "2026-12-05T17:08:49+00:00",
           "horizonRaw": 55,
@@ -27999,6 +27994,11 @@
           "observedAt": "2026-12-30T06:09:28+00:00",
           "horizonRaw": 32,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:00:47+00:00",
+          "horizonRaw": 32,
+          "scarcity": 0.0
         }
       ]
     },
@@ -28007,11 +28007,6 @@
       "loc": "austin-tx",
       "city": "austin",
       "obs": [
-        {
-          "observedAt": "2026-12-04T10:15:00+00:00",
-          "horizonRaw": 29,
-          "scarcity": 0.036
-        },
         {
           "observedAt": "2026-12-04T20:44:22+00:00",
           "horizonRaw": 30,
@@ -28246,6 +28241,11 @@
           "observedAt": "2026-12-30T06:09:32+00:00",
           "horizonRaw": 29,
           "scarcity": 0.033
+        },
+        {
+          "observedAt": "2026-12-30T16:00:52+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.033
         }
       ]
     },
@@ -28254,11 +28254,6 @@
       "loc": "austin-tx",
       "city": "austin",
       "obs": [
-        {
-          "observedAt": "2026-12-03T18:05:44+00:00",
-          "horizonRaw": 59,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-12-04T10:15:01+00:00",
           "horizonRaw": 58,
@@ -28493,6 +28488,11 @@
           "observedAt": "2026-12-30T06:09:34+00:00",
           "horizonRaw": 32,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:00:53+00:00",
+          "horizonRaw": 32,
+          "scarcity": 0.0
         }
       ]
     },
@@ -28501,11 +28501,6 @@
       "loc": "austin-tx",
       "city": "austin",
       "obs": [
-        {
-          "observedAt": "2026-12-02T13:50:31+00:00",
-          "horizonRaw": 29,
-          "scarcity": 0.4
-        },
         {
           "observedAt": "2026-12-03T18:05:45+00:00",
           "horizonRaw": 28,
@@ -28740,6 +28735,11 @@
           "observedAt": "2026-12-30T06:09:35+00:00",
           "horizonRaw": 29,
           "scarcity": 0.12
+        },
+        {
+          "observedAt": "2026-12-30T16:00:54+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.12
         }
       ]
     },
@@ -28748,11 +28748,6 @@
       "loc": "austin-tx",
       "city": "austin",
       "obs": [
-        {
-          "observedAt": "2026-12-02T13:50:32+00:00",
-          "horizonRaw": 44,
-          "scarcity": 0.045
-        },
         {
           "observedAt": "2026-12-03T18:05:47+00:00",
           "horizonRaw": 44,
@@ -28987,6 +28982,11 @@
           "observedAt": "2026-12-30T06:09:36+00:00",
           "horizonRaw": 44,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:00:56+00:00",
+          "horizonRaw": 44,
+          "scarcity": 0.0
         }
       ]
     },
@@ -28995,11 +28995,6 @@
       "loc": "chicago-il",
       "city": "chi",
       "obs": [
-        {
-          "observedAt": "2026-11-22T06:39:52+00:00",
-          "horizonRaw": 59,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-22T16:14:07+00:00",
           "horizonRaw": 59,
@@ -29234,6 +29229,11 @@
           "observedAt": "2026-12-29T22:12:50+00:00",
           "horizonRaw": 59,
           "scarcity": 0.116
+        },
+        {
+          "observedAt": "2026-12-30T16:01:22+00:00",
+          "horizonRaw": 59,
+          "scarcity": 0.209
         }
       ]
     },
@@ -29242,11 +29242,6 @@
       "loc": "chicago-il",
       "city": "chi",
       "obs": [
-        {
-          "observedAt": "2026-11-21T01:28:18+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.318
-        },
         {
           "observedAt": "2026-11-21T21:38:31+00:00",
           "horizonRaw": 29,
@@ -29481,6 +29476,11 @@
           "observedAt": "2026-12-29T22:12:52+00:00",
           "horizonRaw": 29,
           "scarcity": 0.412
+        },
+        {
+          "observedAt": "2026-12-30T16:01:25+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.353
         }
       ]
     },
@@ -29489,11 +29489,6 @@
       "loc": "chicago-il",
       "city": "chi",
       "obs": [
-        {
-          "observedAt": "2026-11-20T16:56:31+00:00",
-          "horizonRaw": 20,
-          "scarcity": 1.0
-        },
         {
           "observedAt": "2026-11-21T01:28:19+00:00",
           "horizonRaw": 19,
@@ -29728,6 +29723,11 @@
           "observedAt": "2026-12-29T22:12:54+00:00",
           "horizonRaw": 20,
           "scarcity": 0.857
+        },
+        {
+          "observedAt": "2026-12-30T16:01:26+00:00",
+          "horizonRaw": 20,
+          "scarcity": 0.762
         }
       ]
     },
@@ -29736,11 +29736,6 @@
       "loc": "chicago-il",
       "city": "chi",
       "obs": [
-        {
-          "observedAt": "2026-11-19T23:01:50+00:00",
-          "horizonRaw": 95,
-          "scarcity": 0.011
-        },
         {
           "observedAt": "2026-11-20T07:06:50+00:00",
           "horizonRaw": 95,
@@ -29975,6 +29970,11 @@
           "observedAt": "2026-12-29T22:12:55+00:00",
           "horizonRaw": 95,
           "scarcity": 0.01
+        },
+        {
+          "observedAt": "2026-12-30T16:01:28+00:00",
+          "horizonRaw": 95,
+          "scarcity": 0.01
         }
       ]
     },
@@ -29983,11 +29983,6 @@
       "loc": "chicago-il",
       "city": "chi",
       "obs": [
-        {
-          "observedAt": "2026-11-19T12:57:51+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.036
-        },
         {
           "observedAt": "2026-11-19T23:01:52+00:00",
           "horizonRaw": 29,
@@ -30222,6 +30217,11 @@
           "observedAt": "2026-12-29T22:12:58+00:00",
           "horizonRaw": 59,
           "scarcity": 0.017
+        },
+        {
+          "observedAt": "2026-12-30T16:01:30+00:00",
+          "horizonRaw": 59,
+          "scarcity": 0.0
         }
       ]
     },
@@ -30230,11 +30230,6 @@
       "loc": "denver-co",
       "city": "denver",
       "obs": [
-        {
-          "observedAt": "2026-11-04T12:04:02+00:00",
-          "horizonRaw": 29,
-          "scarcity": 1.0
-        },
         {
           "observedAt": "2026-11-05T19:59:54+00:00",
           "horizonRaw": 29,
@@ -30469,6 +30464,11 @@
           "observedAt": "2026-12-29T22:13:24+00:00",
           "horizonRaw": 29,
           "scarcity": 1.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:57+00:00",
+          "horizonRaw": 29,
+          "scarcity": 1.0
         }
       ]
     },
@@ -30477,11 +30477,6 @@
       "loc": "los-angeles-ca",
       "city": "la",
       "obs": [
-        {
-          "observedAt": "2026-10-30T15:02:06+00:00",
-          "horizonRaw": 6,
-          "scarcity": 0.167
-        },
         {
           "observedAt": "2026-10-31T19:58:33+00:00",
           "horizonRaw": 7,
@@ -30716,6 +30711,11 @@
           "observedAt": "2026-12-29T22:13:38+00:00",
           "horizonRaw": 14,
           "scarcity": 0.083
+        },
+        {
+          "observedAt": "2026-12-30T16:02:10+00:00",
+          "horizonRaw": 13,
+          "scarcity": 0.0
         }
       ]
     },
@@ -30972,11 +30972,6 @@
       "city": "la",
       "obs": [
         {
-          "observedAt": "2026-10-30T05:41:59+00:00",
-          "horizonRaw": 27,
-          "scarcity": 0.25
-        },
-        {
           "observedAt": "2026-10-30T15:02:08+00:00",
           "horizonRaw": 27,
           "scarcity": 0.286
@@ -31210,6 +31205,11 @@
           "observedAt": "2026-12-29T22:13:41+00:00",
           "horizonRaw": 28,
           "scarcity": 0.414
+        },
+        {
+          "observedAt": "2026-12-30T16:02:13+00:00",
+          "horizonRaw": 27,
+          "scarcity": 0.393
         }
       ]
     },
@@ -43606,11 +43606,6 @@
       "city": "charlottesville",
       "obs": [
         {
-          "observedAt": "2026-11-26T00:17:14+00:00",
-          "horizonRaw": 66,
-          "scarcity": 0.0
-        },
-        {
           "observedAt": "2026-11-26T13:50:26+00:00",
           "horizonRaw": 66,
           "scarcity": 0.0
@@ -43844,6 +43839,11 @@
           "observedAt": "2026-12-29T22:12:40+00:00",
           "horizonRaw": 61,
           "scarcity": 0.019
+        },
+        {
+          "observedAt": "2026-12-30T16:01:12+00:00",
+          "horizonRaw": 60,
+          "scarcity": 0.019
         }
       ]
     },
@@ -43852,11 +43852,6 @@
       "loc": "keswick-va",
       "city": "charlottesville",
       "obs": [
-        {
-          "observedAt": "2026-11-25T14:15:04+00:00",
-          "horizonRaw": 95,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-26T00:17:16+00:00",
           "horizonRaw": 95,
@@ -44091,6 +44086,11 @@
           "observedAt": "2026-12-29T22:12:41+00:00",
           "horizonRaw": 95,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:13+00:00",
+          "horizonRaw": 95,
+          "scarcity": 0.0
         }
       ]
     },
@@ -44099,11 +44099,6 @@
       "loc": "charlottesville-va",
       "city": "charlottesville",
       "obs": [
-        {
-          "observedAt": "2026-11-25T03:31:43+00:00",
-          "horizonRaw": 58,
-          "scarcity": 0.105
-        },
         {
           "observedAt": "2026-11-25T14:15:05+00:00",
           "horizonRaw": 59,
@@ -44338,6 +44333,11 @@
           "observedAt": "2026-12-29T22:12:43+00:00",
           "horizonRaw": 59,
           "scarcity": 0.071
+        },
+        {
+          "observedAt": "2026-12-30T16:01:15+00:00",
+          "horizonRaw": 59,
+          "scarcity": 0.093
         }
       ]
     },
@@ -44346,11 +44346,6 @@
       "loc": "charlottesville-va",
       "city": "charlottesville",
       "obs": [
-        {
-          "observedAt": "2026-11-25T14:15:06+00:00",
-          "horizonRaw": 28,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-26T00:17:19+00:00",
           "horizonRaw": 27,
@@ -44585,6 +44580,11 @@
           "observedAt": "2026-12-29T22:12:44+00:00",
           "horizonRaw": 29,
           "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:16+00:00",
+          "horizonRaw": 29,
+          "scarcity": 0.0
         }
       ]
     },
@@ -44593,11 +44593,6 @@
       "loc": "charlottesville-va",
       "city": "charlottesville",
       "obs": [
-        {
-          "observedAt": "2026-11-24T19:29:31+00:00",
-          "horizonRaw": 95,
-          "scarcity": 0.014
-        },
         {
           "observedAt": "2026-11-25T03:31:46+00:00",
           "horizonRaw": 94,
@@ -44832,6 +44827,11 @@
           "observedAt": "2026-12-29T22:12:46+00:00",
           "horizonRaw": 95,
           "scarcity": 0.027
+        },
+        {
+          "observedAt": "2026-12-30T16:01:18+00:00",
+          "horizonRaw": 94,
+          "scarcity": 0.027
         }
       ]
     },
@@ -44840,11 +44840,6 @@
       "loc": "charlottesville-va",
       "city": "charlottesville",
       "obs": [
-        {
-          "observedAt": "2026-11-23T07:28:19+00:00",
-          "horizonRaw": 95,
-          "scarcity": 0.0
-        },
         {
           "observedAt": "2026-11-24T19:29:34+00:00",
           "horizonRaw": 95,
@@ -45077,6 +45072,11 @@
         },
         {
           "observedAt": "2026-12-29T22:12:48+00:00",
+          "horizonRaw": 95,
+          "scarcity": 0.0
+        },
+        {
+          "observedAt": "2026-12-30T16:01:20+00:00",
           "horizonRaw": 95,
           "scarcity": 0.0
         }
